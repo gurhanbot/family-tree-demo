@@ -319,7 +319,7 @@ function sampleAnc(){const f=M.blank();const N=[['Emma Rose Brooks','1981',''],[
   const ids=N.map((n,i)=>M.add(f,{n:n[0],b:n[1],d:n[2],sx:i?(i%2?'m':'f'):'f'}));for(let i=0;i<15;i++){const u=M.union(f,ids[2*i+1],ids[2*i+2]);M.child(f,u,ids[i])}f.me=ids[0];f.top=ids[15];f.title='The Family of Emma Brooks';f.sub='Five generations, 1867 to today';return f}
 
 // ---------- state ----------
-const DEMO=!!window.__DEMO,BUY='https://www.etsy.com/shop/PaperFeastStudio';
+const DEMO=!!window.__DEMO,BUY='https://www.etsy.com/listing/4653225617';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 let F=M.blank(),O={...DEF,gens:9,cache:{}},tab='people',sel=null,zoom=1,undo=[],redo=[],last=null,pendF=null,started=false;
 const LS='type-and-grow';
